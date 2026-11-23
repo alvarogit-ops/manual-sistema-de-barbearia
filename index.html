@@ -1,4 +1,6 @@
-<html lang="pt-BR" data-bs-theme="dark"><head>
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="dark">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Barber Grid — Manual do Usuário</title>
@@ -26,6 +28,20 @@
 
         h1, h2, h3, h4, h5, .brand-font {
             font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Imagens do Manual */
+        .manual-img {
+            display: block;
+            max-width: 100%;
+            max-height: 420px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            margin: 0.75rem 0 1rem 0;
+            border-radius: 10px;
+            border: 1px solid var(--bs-border-color);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
         }
 
         /* Destaque Dourado */
@@ -271,24 +287,24 @@
                             <h4 class="h5 fw-bold text-gold"><i class="bi bi-person-plus me-2"></i>Criando uma conta e fazendo login</h4>
                         </div>
                         <div class="card-body">
-                            <div class="d-flex gap-3 mb-3">
+                            <div class="d-flex gap-3 mb-4">
                                 <div class="step-number">1</div>
-                                <div>
+                                <div class="min-w-0 flex-grow-1">
                                     <h6>Acesse a tela de Login</h6>
-                                    <p class="text-secondary mb-0">Navegue até a rota <code>http://barbergrid.chilecentral.cloudapp.azure.com/login?next=/</code> e clique em <strong>"Criar uma conta"</strong> se for seu primeiro acesso.</p>
-                                    <p>Para fins de dados de teste, use o email cliente@teste.com e a senha Barbearia2026.</p>
-                                    <img src="img/2 - página login.png">
+                                    <p class="text-secondary mb-1">Navegue até a rota <code>http://barbergrid.chilecentral.cloudapp.azure.com/login?next=/</code> e clique em <strong>"Criar uma conta"</strong> se for seu primeiro acesso.</p>
+                                    <p class="text-secondary small mb-2">Para fins de dados de teste, use o email <code>cliente@teste.com</code> e a senha <code>Barbearia2026</code>.</p>
+                                    <img src="img/2 - página login.png" alt="Tela de login do Barber Grid" class="manual-img" loading="lazy">
                                 </div>
                             </div>
                             <div class="d-flex gap-3">
                                 <div class="step-number">2</div>
-                                <div>
+                                <div class="min-w-0 flex-grow-1">
                                     <h6>Preencha seus dados</h6>
-                                    <p class="text-secondary mb-0">Informe seu Nome Completo, Telefone de contato, E-mail válido e crie uma Senha segura.</p>
-                                    <p class="text-secondary small mt-1">
-    Dica: escolha uma senha forte e guarde seu e-mail de acesso com atenção. Caso esqueça a senha, utilize a opção <strong>Esqueci minha senha</strong> na tela de login.
-</p>
-                                    <img src="img/3 - criando a conta.png">
+                                    <p class="text-secondary mb-1">Informe seu Nome Completo, Telefone de contato, E-mail válido e crie uma Senha segura.</p>
+                                    <p class="text-secondary small mt-1 mb-2">
+                                        Dica: escolha uma senha forte e guarde seu e-mail de acesso com atenção. Caso esqueça a senha, utilize a opção <strong>Esqueci minha senha</strong> na tela de login.
+                                    </p>
+                                    <img src="img/3 - criando a conta.png" alt="Tela de criação de conta" class="manual-img" loading="lazy">
                                 </div>
                             </div>
                         </div>
@@ -301,17 +317,29 @@
                         </div>
                         <div class="card-body">
                             <ol class="list-group list-group-numbered list-group-flush mb-3">
-                                <li class="list-group-item bg-transparent text-secondary">Acesse a aba <strong>Agendar</strong> no menu principal.</li>
-                                <img src="img/4 - agendando.png">
-                                <li class="list-group-item bg-transparent text-secondary">Ou na navegação global</li>
-                                <img src="img/5 - outra forma de ir agendando.png">
-                                <li class="list-group-item bg-transparent text-secondary">Escolha o serviço desejado (Corte, Barba, Combo, etc.).</li>
-                                <img src="img/6 - escolhendo serviço.png">
-                                <li class="list-group-item bg-transparent text-secondary">Selecione o dia desejado no calendário. Apenas dias válidos exibirão horários livres.</li>
-                                <img src="img/7 - agendar.png">
-                                <li class="list-group-item bg-transparent text-secondary">Clique no horário disponível desejado.</li>
-                                <img src="img/8 - agendar.png">
-                                <li class="list-group-item bg-transparent text-secondary">Adicione observações (opcional) e clique em <strong>Confirmar</strong>.</li>
+                                <li class="list-group-item bg-transparent text-secondary">
+                                    Acesse a aba <strong>Agendar</strong> no menu principal.
+                                    <img src="img/4 - agendando.png" alt="Aba Agendar no menu principal" class="manual-img" loading="lazy">
+                                </li>
+                                <li class="list-group-item bg-transparent text-secondary">
+                                    Ou na navegação global.
+                                    <img src="img/5 - outra forma de ir agendando.png" alt="Navegação global para agendar" class="manual-img" loading="lazy">
+                                </li>
+                                <li class="list-group-item bg-transparent text-secondary">
+                                    Escolha o serviço desejado (Corte, Barba, Combo, etc.).
+                                    <img src="img/6 - escolhendo serviço.png" alt="Escolha do serviço" class="manual-img" loading="lazy">
+                                </li>
+                                <li class="list-group-item bg-transparent text-secondary">
+                                    Selecione o dia desejado no calendário. Apenas dias válidos exibirão horários livres.
+                                    <img src="img/7 - agendar.png" alt="Seleção de data no agendamento" class="manual-img" loading="lazy">
+                                </li>
+                                <li class="list-group-item bg-transparent text-secondary">
+                                    Clique no horário disponível desejado.
+                                    <img src="img/8 - agendar.png" alt="Seleção de horário disponível" class="manual-img" loading="lazy">
+                                </li>
+                                <li class="list-group-item bg-transparent text-secondary">
+                                    Adicione observações (opcional) e clique em <strong>Confirmar</strong>.
+                                </li>
                             </ol>
                             <div class="alert alert-warning d-flex align-items-center gap-2 mb-0" role="alert">
                                 <i class="bi bi-exclamation-triangle-fill fs-4"></i>
