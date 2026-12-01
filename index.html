@@ -168,7 +168,7 @@
         }
     </style>
 </head>
-<body>
+<body class="d-flex flex-column min-vh-100">
 
     <!-- HERO SECTION -->
     <header class="hero-section text-white mb-4">
@@ -283,9 +283,9 @@
 
                     <!-- PASSO 1: CADASTRO -->
                     <div class="card doc-card mb-4 bg-body-tertiary">
-                    <div class="card-header bg-transparent border-0 pt-3">
-                        <h4 class="h5 fw-bold text-gold"><i class="bi bi-person-plus me-2"></i>Criando uma conta e fazendo login</h4>
-                    </div>
+                        <div class="card-header bg-transparent border-0 pt-3">
+                            <h4 class="h5 fw-bold text-gold"><i class="bi bi-person-plus me-2"></i>Criando uma conta e fazendo login</h4>
+                        </div>
                         <div class="card-body">
                             <div class="d-flex align-items-start gap-3 mb-4">
                                 <div class="step-number">1</div>
@@ -318,7 +318,7 @@
                         <div class="card-body">
                             <ol class="list-group list-group-numbered list-group-flush mb-3">
                                 <li class="list-group-item bg-transparent text-secondary">
-                                    Acesse a aba <strong>Agendar</strong> no menu principal.
+                                    Clique na aba <strong>Agendar</strong> no menu principal.
                                     <img src="img/4 - agendando.png" alt="Aba Agendar no menu principal" class="manual-img" loading="lazy">
                                 </li>
                                 <li class="list-group-item bg-transparent text-secondary">
@@ -338,7 +338,7 @@
                                     <img src="img/8 - agendar.png" alt="Seleção de horário disponível" class="manual-img" loading="lazy">
                                 </li>
                                 <li class="list-group-item bg-transparent text-secondary">
-                                    Adicione observações (opcional) e clique em <strong>Confirmar</strong>.
+                                    Adicione observações (opcional) e clique em <strong>Confirmar</strong>. Ao concluir, você será direcionado à tela de confirmação com o resumo do agendamento.
                                 </li>
                             </ol>
                             <div class="alert alert-warning d-flex align-items-center gap-2 mb-0" role="alert">
@@ -350,17 +350,24 @@
                         </div>
                     </div>
 
-                    <!-- PASSO 3: GERENCIAR RESERVAS -->
+                    <!-- PASSO 3: GERENCIAR RESERVAS (VER E CANCELAR) -->
                     <div class="card doc-card mb-4 bg-body-tertiary">
                         <div class="card-header bg-transparent border-0 pt-3">
-                            <h4 class="h5 fw-bold text-gold"><i class="bi bi-journal-bookmark me-2"></i>Minhas Reservas &amp; Cancelamentos</h4>
+                            <h4 class="h5 fw-bold text-gold"><i class="bi bi-journal-bookmark me-2"></i>Como ver agendamentos feitos e cancelar</h4>
                         </div>
                         <div class="card-body">
-                            <p class="text-secondary">Na aba <strong>"Minhas reservas"</strong> você encontra duas abas principais:</p>
-                            <ul>
-                                <li><strong>Próximas:</strong> Exibe agendamentos futuros. Você pode clicar no item para ver detalhes ou solicitar o <strong>Cancelamento</strong>.</li>
-                                <li><strong>Histórico:</strong> Registros de atendimentos antigos já concluídos ou cancelados.</li>
-                            </ul>
+                            <p class="text-secondary">Depois de clicar em <strong>Agendar</strong> e confirmar um horário, você pode acompanhar ou cancelar sua reserva a qualquer momento:</p>
+                            <ol class="list-group list-group-numbered list-group-flush mb-3">
+                                <li class="list-group-item bg-transparent text-secondary">
+                                    Acesse a aba <strong>Minhas reservas</strong> no menu superior.
+                                </li>
+                                <li class="list-group-item bg-transparent text-secondary">
+                                    Na aba <strong>Próximas</strong>, visualize seus agendamentos futuros com serviço, data, horário e status atual (<span class="badge badge-solicitado">Solicitado</span> ou <span class="badge badge-confirmado">Confirmado</span>). Para atendimentos já encerrados ou cancelados, abra a aba <strong>Histórico</strong>.
+                                </li>
+                                <li class="list-group-item bg-transparent text-secondary">
+                                    Para cancelar uma reserva ativa, abra o agendamento na aba <strong>Próximas</strong> e clique em <strong>Cancelar agendamento</strong> (ou no botão de cancelamento exibido no item). O status mudará para <span class="badge badge-cancelado">Cancelado</span> e o horário voltará a ficar disponível na agenda.
+                                </li>
+                            </ol>
                         </div>
                     </div>
                 </section>
@@ -375,6 +382,22 @@
                     <p class="text-secondary">
                         Acesso exclusivo para administradores da barbearia (usuário com privilégios de <em>staff</em>).
                     </p>
+
+                    <div class="card doc-card mb-4 bg-body-tertiary">
+                        <div class="card-header bg-transparent border-0 pt-3">
+                            <h4 class="h5 fw-bold text-gold"><i class="bi bi-box-arrow-in-right me-2"></i>Como acessar o sistema como Administrador</h4>
+                        </div>
+                        <div class="card-body">
+                            <ol class="list-group list-group-numbered list-group-flush mb-0">
+                                <li class="list-group-item bg-transparent text-secondary">
+                                    Acesse a tela de login em <code>/login</code> e entre com o e-mail e a senha de uma conta configurada com permissão de <em>staff</em> (<code>is_staff=True</code>), que é de administrador.
+                                </li>
+                                <li class="list-group-item bg-transparent text-secondary">
+                                    Após autenticar-se, utilize o menu administrativo para acessar <strong>Agenda</strong>, <strong>A Confirmar</strong> ou <strong>Cadastros</strong> (para configurações avançadas de banco/usuários, acesse <code>/admin</code> com uma conta de superusuário/staff).
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
 
                     <div class="row g-3 mb-4">
                         <div class="col-md-6">
